@@ -1,0 +1,270 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #28399b;
+  background: #fff;
+}
+
+.navbar {
+  width: 82%;
+  margin: 45px auto 80px;
+  height: 60px;
+  background: #28399b;
+  border-radius: 0 30px 30px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px 0 110px;
+  position: relative;
+}
+
+.logo {
+  width: 95px;
+  position: absolute;
+  left: -80px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 18px;
+  font-size: 16px;
+}
+
+nav a.active,
+nav a:hover {
+  color: #ffd500;
+}
+
+.navbar button {
+  background: #ffd500;
+  color: #28399b;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.contact-section {
+  width: 82%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.small-title {
+  color: #999;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.contact-info h1 {
+  font-size: 78px;
+  font-weight: 900;
+  line-height: 1;
+  border-bottom: 2px solid #bbb;
+  width: fit-content;
+  margin-bottom: 30px;
+}
+
+.yellow-text {
+  color: #ffd500;
+  font-size: 27px;
+  line-height: 1.35;
+  font-weight: 900;
+  max-width: 600px;
+  min-height: 80px;
+  margin-bottom: 45px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 34px;
+}
+
+.info-item .icon {
+  width: 55px;
+  font-size: 48px;
+  color: #28399b;
+}
+
+.info-item h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.info-item p {
+  color: #44507e;
+  font-size: 18px;
+}
+
+.contact-form {
+  border: 1.5px solid #28399b;
+  border-radius: 22px;
+  padding: 35px 35px 40px;
+}
+
+.contact-form h2 {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1.5px solid #ded25b;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 30px;
+  outline: none;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  height: 160px;
+  resize: none;
+}
+
+.contact-form p {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.contact-form button {
+  width: 85%;
+  display: block;
+  margin: auto;
+  background: #ffd500;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.contact-form button span {
+  margin-left: 25px;
+  font-size: 28px;
+}
+
+footer {
+  border-top: 1px solid #ddd45a;
+  width: 100%;
+  margin-top: 70px;
+  padding: 40px 9%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 60px;
+}
+
+.footer-box img {
+  width: 80px;
+}
+
+.footer-box h4 {
+  margin: 15px 0;
+  color: #28399b;
+  text-transform: uppercase;
+}
+
+.footer-box p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.footer-box a {
+  display: block;
+  color: #d6bf00;
+  text-decoration: none;
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+.footer-box input {
+  padding: 10px 14px;
+  border: 1px solid #aaa;
+  border-radius: 25px;
+}
+
+.footer-box button {
+  display: block;
+  margin-top: 10px;
+  background: #28399b;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 25px;
+}
+
+.copyright {
+  border-top: 1px solid #ddd;
+  padding: 25px 9%;
+  display: flex;
+  justify-content: space-between;
+  color: #777;
+  font-size: 13px;
+}
+
+@media(max-width: 900px) {
+  .navbar,
+  .contact-section {
+    width: 90%;
+  }
+
+  .navbar {
+    padding-left: 20px;
+  }
+
+  .logo {
+    position: static;
+    width: 60px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .contact-section,
+  footer {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info h1 {
+    font-size: 48px;
+  }
+
+  .yellow-text {
+    font-size: 22px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+
+  .copyright {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
